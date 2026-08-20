@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi there! 👋 I'm Abdullah
 
-<!--
-**abdullah-t-dev/abdullah-t-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Flutter Developer | Mobile App Developer
 
-Here are some ideas to get you started:
+I'm a passionate Flutter developer focused on building modern, responsive, and user-friendly mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+
+* 📱 Flutter mobile applications
+* 🔥 Firebase & Firestore integration
+* 🎨 Modern UI/UX development
+* 🌐 REST API integration
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+* Dart
+* Python
+* HTML & CSS
+
+**Framework & Tools**
+
+* Flutter
+* Firebase
+* Cloud Firestore
+* Firebase Authentication
+* REST APIs
+* Git & GitHub
+* VS Code
+
+### 📌 Featured Projects
+
+**🔥 Flutter & Firebase Projects**
+
+* 💊 **Pharmacy App** — Flutter + Firebase
+* 🛒 **E-Commerce App** — Flutter + Firebase
+
+**🌐 Flutter & REST API Projects**
+
+* 📰 **News App** — Flutter + REST API
+* 🦠 **Corona App** — Flutter + REST API
+* 💬 **Random Quote Generator** — Flutter + REST API
+
+**🎨 Flutter UI Projects**
+
+* ✂️ **Barber Shop**
+* 👟 **Shoes Shop**
+* 🚗 **Car Rental App**
+* 🍔 **Hamburger App**
+
+### 📚 Currently Learning
+
+* Advanced Flutter
+* Clean Architecture
+* Firebase
+* REST APIs
+* State Management
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, building projects, and collaborating with other developers.
+
+⭐ Feel free to explore my repositories and check out my projects!
